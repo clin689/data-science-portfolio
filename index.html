@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CHEN LIN — Data Science Portfolio</title>
+<meta name="description" content="CISC7204 data science portfolio of CHEN LIN (MC659981), University of Macau: semester project, assignments and reflection.">
+<style>
+:root{--cream:#f7f4ec;--paper:#fffdf8;--teal:#0f3d3e;--rust:#b4553a;--gold:#c9973f;--ink:#1e2e2d;--muted:#6b7f7d;--line:#d8d5c8;--card:#efeadd}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(15,61,62,.25)}
+a:hover{border-bottom-color:var(--rust);color:var(--rust)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 32px}
+header.site{border-bottom:1px solid var(--line);background:var(--cream);position:sticky;top:0;z-index:10}
+header.site .wrap{display:flex;align-items:baseline;justify-content:space-between;padding-top:18px;padding-bottom:16px;gap:20px}
+.brand{font-weight:700;letter-spacing:.14em;font-size:12px;color:var(--teal);text-transform:uppercase}
+nav a{margin-left:22px;font-size:13px;color:var(--muted);border:none;letter-spacing:.02em}
+nav a:hover{color:var(--rust)}
+nav a.on{color:var(--teal);font-weight:700}
+main{padding:56px 0 40px}
+.eyebrow{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--rust);font-weight:700;margin:0 0 14px}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:56px;line-height:1.06;letter-spacing:-.015em;color:var(--teal);margin:0 0 22px}
+h2{font-family:Georgia,serif;font-weight:700;font-size:30px;line-height:1.18;color:var(--teal);margin:0 0 14px}
+h3{font-size:15px;color:var(--teal);margin:0 0 6px}
+.lead{font-size:21px;line-height:1.55;color:#2c3e3d;max-width:760px}
+.small{font-size:13px;color:var(--muted)}
+hr.rule{border:0;border-top:2px solid var(--teal);margin:34px 0 34px}
+hr.thin{border:0;border-top:1px solid var(--line);margin:26px 0}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:34px 0 6px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0}
+.meta dt{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 4px}
+.meta dd{margin:0;font-size:14px;color:var(--teal);font-weight:700}
+.actions{display:flex;gap:14px;flex-wrap:wrap;margin:30px 0 0}
+.btn{display:inline-block;background:var(--teal);color:#fff;padding:12px 20px;border:none;font-size:13.5px;letter-spacing:.02em}
+.btn:hover{background:#0b2f30;color:#fff}
+.btn.ghost{background:transparent;color:var(--teal);border:1px solid var(--teal)}
+.btn.ghost:hover{background:var(--teal);color:#fff}
+section{padding:54px 0 0}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:22px}
+.card{background:var(--paper);border:1px solid var(--line);padding:24px 22px}
+.card .num{font-size:11px;letter-spacing:.14em;color:var(--gold);font-weight:700}
+.card h3{font-size:19px;font-family:Georgia,serif;margin:8px 0 8px}
+.card p{font-size:14.5px;color:#3a4a48;margin:0 0 12px}
+.card .go{font-size:12px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;border:none}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:26px 0}
+.stat{border-top:3px solid var(--gold);padding-top:12px}
+.stat b{display:block;font-size:38px;line-height:1;color:var(--teal);font-family:Georgia,serif}
+.stat span{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:8px}
+.two{display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:start}
+figure{margin:24px 0 0}
+figure img{width:100%;height:auto;display:block;border:1px solid var(--line);background:#fff}
+figcaption{font-size:12.5px;color:var(--muted);margin-top:8px;line-height:1.5}
+.note{background:#fbf1ec;border-left:4px solid var(--rust);padding:16px 20px;font-size:14px;color:#5a3b31;margin:24px 0}
+table{width:100%;border-collapse:collapse;margin:18px 0;font-size:14px}
+th{text-align:left;background:var(--teal);color:#fff;padding:9px 10px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:700}
+td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:nth-child(even) td{background:var(--paper)}
+ul.clean{padding-left:20px;margin:14px 0}
+ul.clean li{margin:6px 0}
+.kicker{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+.navpages{display:flex;justify-content:space-between;border-top:1px solid var(--line);margin-top:64px;padding-top:22px;font-size:13px}
+footer.site{border-top:1px solid var(--line);margin-top:60px;padding:28px 0 40px;font-size:12.5px;color:var(--muted)}
+footer.site a{border:none}
+@media(max-width:820px){h1{font-size:38px}.lead{font-size:18px}.meta{grid-template-columns:1fr 1fr}.grid3,.stats,.two{grid-template-columns:1fr}nav{display:none}}
+</style></head>
+<body>
+<header class="site"><div class="wrap"><a class="brand" href="index.html">CHEN LIN · DATA SCIENCE</a><nav><a href="index.html" class="on">About</a><a href="semester-project.html" class="">Semester Project</a><a href="assignment-01.html" class="">Assignment 01</a><a href="assignment-02.html" class="">Assignment 02</a><a href="reflection.html" class="">Reflection</a><a href="https://github.com/clin689" target="_blank" rel="noopener">GitHub</a></nav></div></header>
+<main><div class="wrap">
+
+<p class="eyebrow">CISC7204 · Data Science and Data Visualization · 2026/2027</p>
+<h1>A portfolio is an argument about how you work.</h1>
+<p class="lead">I am <strong>CHEN LIN</strong>, a data science student at the University of Macau. This site collects three pieces of work — a team semester project, an exploratory analysis assignment, and a visualisation assignment — together with the evidence behind each claim and the limits I would put on it.</p>
+<dl class="meta">
+<div><dt>Student</dt><dd>CHEN LIN</dd></div>
+<div><dt>Student ID</dt><dd>MC659981</dd></div>
+<div><dt>Team</dt><dd>Class F · Team 03</dd></div>
+<div><dt>GitHub</dt><dd><a href="https://github.com/clin689" target="_blank" rel="noopener">@clin689</a></dd></div>
+</dl>
+<div class="actions"><a class="btn" href="semester-project.html">View the semester project</a><a class="btn ghost" href="https://github.com/clin689/data-science-project" target="_blank" rel="noopener">Project repository</a></div>
+
+<section><p class="kicker">What this portfolio demonstrates</p><h2>Three habits, not three screenshots</h2>
+<div class="grid3">
+<div class="card"><div class="num">01</div><h3>Definition discipline</h3><p>Every variable has one meaning, written down before analysis: overnight trips, not all visitors; real GDP per capita at PPP, not nominal output.</p></div>
+<div class="card"><div class="num">02</div><h3>Reproducibility</h3><p>A script, a notebook and result files that agree, with the sample size printed beside every estimate. A number that cannot be re-run is a rumour.</p></div>
+<div class="card"><div class="num">03</div><h3>Visual argument</h3><p>Charts that state their baseline, keep the full window, and separate what the data show from what I would like them to show.</p></div>
+</div></section>
+
+<section><p class="kicker">The work</p><h2>Three pieces, one thread</h2>
+<div class="grid3">
+<div class="card"><div class="num">01</div><h3>Semester Project</h3><p>A six-person study of whether overnight tourist arrivals track Macao's real GDP per capita, 2000–2024. I integrated the report and led the presentation.</p><a class="go" href="semester-project.html">Open the project →</a></div>
+<div class="card"><div class="num">02</div><h3>Assignment 01</h3><p>Python, pandas, cleaning and exploratory analysis across six modules, plus a preliminary proposal on discount depth and customer retention.</p><a class="go" href="assignment-01.html">Open Assignment 01 →</a></div>
+<div class="card"><div class="num">03</div><h3>Assignment 02</h3><p>Visualisation with Matplotlib, Seaborn and Plotly, Dash dashboards, and the revised pair proposal for the Macao tourism project.</p><a class="go" href="assignment-02.html">Open Assignment 02 →</a></div>
+</div></section>
+
+<section><p class="kicker">In short</p><h2>What I would say in an interview</h2>
+<p class="lead">I can take a messy public dataset, define it precisely, build an analysis that someone else can re-run, and explain the result without overstating it. The three pieces below are the evidence for that sentence — including the places where the evidence stops.</p>
+<p><a href="reflection.html">Read the 200-word reflection →</a></p></section>
+
+<div class="navpages"><a href="index.html">← Portfolio home</a><a href="reflection.html">Reflection →</a></div>
+</div></main>
+<footer class="site"><div class="wrap">CHEN LIN · MC659981 · CISC7204 Data Science and Data Visualization · University of Macau · 2026/2027<br>
+<a href="https://github.com/clin689" target="_blank" rel="noopener">github.com/clin689</a> · <a href="https://clin689.github.io/data-science-portfolio/" target="_blank" rel="noopener">clin689.github.io/data-science-portfolio</a></div></footer>
+</body></html>
